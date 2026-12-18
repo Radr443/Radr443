@@ -10,22 +10,9 @@
 
 
 
-<h3 align="left">My Socials:</h3>
-<p align="left">
-<a href="https://github.com/Radr443" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Radr443" height="30" width="40" /></a>
-<a href="https://twitter.com/radrr443" target="blank"><img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/twitter/twitter-original.svg" alt="radrr443" height="30" width="40" /></a>
-<a href="https://discord.com/users/636336865708081199" target="blank"><img align="center" src="https://raw.githubusercontent.com/simple-icons/simple-icons/refs/heads/develop/icons/discord.svg" alt="Radrrrr" height="30" width="40" /></a>
-
-<h3 align="left">Operating Systems i use:</h3>
-<p align="left">
-<img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" " height="30" width="40" /></a> 
-<img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"  height="30" width="40" /></a>
-
-## 🔎 Currently Learning
-- Windows Forensics | Malware Analysis 🔎
-- Offensive security ⚠️
-- DevSecOps | Systems | Data 💻
-- OSINT Exploring 🌐
+<p align="center">
+  <img src="https://db.amnt.io/storage/v1/object/public/generated_images/svg-api/7utmQDptgcSq/amnt.svg" width="100%" />
+</p>
 
 ## 🛠️ Current Projects
 - Seraph Software [Owner/Developer]
