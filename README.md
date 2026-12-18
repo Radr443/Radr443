@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://db.amnt.io/storage/v1/object/public/generated_images/svg-api/URyEcfx7kOLl/amnt.svg" width="60%">
+  <img src="https://gradient-svg-generator.vercel.app/api/svg?text=LOST%20IN%20THE%20STARS&template=banner-dark&height=220" width="100%">
 </p>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Regular+400+&size=17&letterSpacing=small&duration=2250&pause=1000&color=199A0C&background=FFFFFF00&width=435&lines=%24whoami;Radr+%3A)" alt="Typing SVG" /></a>
